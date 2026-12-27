@@ -6,7 +6,7 @@
 
 This dashboard tracks theoretical P&L from Solana memecoin alerts. **No actual trades are executed.**
 
-**Last Updated:** 2026-12-27 19:55 CET
+**Last Updated:** 2026-12-28 00:26 CET
 
 **Tracked:** 20 pre-V2 real alerts + 6 Rules V2 trades + 560 missed (filtered out)
 
